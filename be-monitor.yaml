@@ -173,7 +173,7 @@ logger:
   level: INFO
 
 wifi:                                     # same AP as the emulator => same channel
-  sid: !secret wifi_ssid
+  ssid: !secret wifi_ssid
   password: !secret wifi_password
   reboot_timeout: 30min
   enable_btm: true
